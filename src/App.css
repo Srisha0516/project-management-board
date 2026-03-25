@@ -1,0 +1,95 @@
+/* App.css - dark theme for project board */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+input, select, textarea {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+button {
+  background-color: #4c6ef5;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #3b5bdb;
+}
+
+.project-board {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+.kanban-columns {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 20px;
+}
+
+.kanban-column {
+  min-width: 280px;
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  padding: 10px;
+  flex-shrink: 0;
+}
+
+.task-card {
+  background-color: #2c2c2c;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 10px;
+  cursor: grab;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+  transition: transform 0.1s, box-shadow 0.2s;
+}
+
+.task-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.task-card.overdue {
+  border-left: 6px solid #f03e3e !important;
+}
+
+.task-card[data-priority="High"] {
+  border-left: 6px solid #f03e3e;
+}
+
+.task-card[data-priority="Medium"] {
+  border-left: 6px solid #fcc419;
+}
+
+.task-card[data-priority="Low"] {
+  border-left: 6px solid #37b24d;
+}
+
+.add-task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #1e1e1e;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
